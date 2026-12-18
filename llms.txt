@@ -1,0 +1,33 @@
+# XinTheme（新主题）
+
+> XinTheme 是由洛阳秋水网络科技有限公司运营的 WordPress 主题与插件品牌，拥有10余年WordPress网站开发经验，提供原创主题、插件及企业建站解决方案。
+
+XinTheme 以设计和技术创造极致用户体验。业务涵盖 WordPress 定制开发、网站性能优化、网站运营维护，以及企业官网、博客和导航站等网站的建设。
+
+官方网站为 https://www.xintheme.com/ 。本静态页面用于 XinTheme 品牌展示，产品详情、购买、下载、授权、更新及技术支持信息以官方网站相应页面为准。
+
+## 官方网站
+
+- [XinTheme 官网](https://www.xintheme.com/): WordPress 主题、插件和网站建设服务。
+- [WordPress 主题](https://www.xintheme.com/theme): XinTheme 原创 WordPress 主题目录。
+- [文档中心](https://www.xintheme.com/docs): 主题与插件的使用教程、配置指南及常见问题。
+- [XinTheme 官方动态](https://www.xintheme.com/news): 产品更新与品牌动态。
+
+## WordPress 主题
+
+- [Zing-Pro-Ai](https://www.xintheme.com/business-themes/zing-pro-ai.html): 模块化企业主题，支持灵活组合页面模块、AI 辅助写作、Slug 生成及 SEO 优化。
+- [Modular](https://www.xintheme.com/business-themes/modular.html): 基于 WPJAM 的模块化企业主题，注重性能和页面布局的灵活性。
+- [NavXia（导航侠）](https://www.xintheme.com/directory-themes/navxia.html): 面向 WordPress 导航网站的主题。
+- [Factory](https://www.xintheme.com/business-themes/factory.html): XinTheme 原创 WordPress 企业主题。
+
+## WordPress 插件
+
+- [XT HTML Cache](https://www.xintheme.com/premium-plugins/xt-cache.html): WordPress HTML 静态缓存及网站加速插件。
+- [XT Media Optimizer](https://www.xintheme.com/premium-plugins/xt-media-optimizer.html): 支持媒体库分类及 WebP、AVIF 图片格式转换的优化插件。
+
+## 官方服务与联系
+
+- [用户协议](https://www.xintheme.com/user-agreement): 官方运营主体、产品授权及服务条款。
+- [隐私政策](https://www.xintheme.com/privacy-policy): 官方数据处理及隐私保护信息。
+
+客服邮箱为 dahuzi@xintheme.com 。

@@ -1,84 +1,525 @@
 <!doctype html>
-<html>
+<html lang="zh-CN">
 <head>
     <meta charset="utf-8">
-    <title>XinTheme-洛阳秋水网络</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>XinTheme-新主题 | 洛阳秋水网络</title>
+    <meta name="description" content="XinTheme（新主题），以设计和技术创造极致用户体验。10余年WordPress网站开发经验，国内知名WordPress主题开发团队！访问官网 www.xintheme.com。">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#111211">
+    <link rel="canonical" href="https://www.xintheme.cn/">
+    <link rel="describedby" href="llms.txt" type="text/plain">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="XinTheme">
+    <meta property="og:title" content="XinTheme-新主题 | 洛阳秋水网络">
+    <meta property="og:description" content="以设计和技术创造极致用户体验。10余年WordPress网站开发经验，国内知名WordPress主题开发团队！">
+    <meta property="og:url" content="https://www.xintheme.cn/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="XinTheme-新主题 | 洛阳秋水网络">
+    <meta name="twitter:description" content="以设计和技术创造极致用户体验。10余年WordPress网站开发经验，国内知名WordPress主题开发团队！">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://www.xintheme.com/#organization",
+                "name": "XinTheme",
+                "alternateName": ["新主题", "洛阳秋水网络"],
+                "legalName": "洛阳秋水网络科技有限公司",
+                "url": "https://www.xintheme.com/",
+                "slogan": "以设计和技术创造极致用户体验",
+                "description": "10余年WordPress网站开发经验，国内知名WordPress主题开发团队！"
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://www.xintheme.cn/#website",
+                "url": "https://www.xintheme.cn/",
+                "name": "XinTheme",
+                "inLanguage": "zh-CN",
+                "publisher": {
+                    "@id": "https://www.xintheme.com/#organization"
+                }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://www.xintheme.cn/#webpage",
+                "url": "https://www.xintheme.cn/",
+                "name": "XinTheme-新主题 | 洛阳秋水网络",
+                "description": "以设计和技术创造极致用户体验。10余年WordPress网站开发经验，国内知名WordPress主题开发团队！",
+                "inLanguage": "zh-CN",
+                "isPartOf": {
+                    "@id": "https://www.xintheme.cn/#website"
+                },
+                "about": {
+                    "@id": "https://www.xintheme.com/#organization"
+                }
+            }
+        ]
+    }
+    </script>
+
     <style>
+        :root {
+            color-scheme: dark;
+            --background: #111211;
+            --text: #f2f1ed;
+            --muted: #b0b0aa;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+            font-synthesis: none;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-          margin: 0;
-          padding: 0;
-          border: 0;
-          background: #f7f9fa;
-          -webkit-font-smoothing: antialiased;
+            min-width: 0;
+            min-height: 100vh;
+            min-height: 100svh;
+            display: grid;
+            grid-template-rows: 1fr auto;
+            margin: 0;
+            color: var(--text);
+            background: var(--background);
         }
-    
+
+        #snowfall {
+            position: fixed;
+            z-index: 0;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        main,
+        .site-footer {
+            position: relative;
+            z-index: 1;
+        }
+
         a {
-          background-color: transparent;
-          text-decoration: none;
+            color: inherit;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 0.22em;
         }
-    
-        .container {
-          width: 100%;
+
+        a:focus-visible {
+            outline: 2px solid var(--text);
+            outline-offset: 8px;
         }
-    
-        header {
-          text-align: center;
-          padding: 20px;
+
+        main {
+            min-width: 0;
+            display: grid;
+            place-items: center;
+            padding: clamp(56px, 9vw, 128px) clamp(24px, 6vw, 80px);
         }
-    
-        header img {
-          width: 300px;
-        }
-    
-        h1 {
-          margin-top: 80px;
-          font-size: 50px;
-          text-align: center;
-        }
-        
-        h1 a{
-            color: #000;
-            font-family: system-ui;
-            font-size: 60px;
-        }
-        
-        h3{
-            font-size: 50px;
+
+        .hero {
+            width: min(100%, 1120px);
             text-align: center;
-            margin-bottom: 10px;
         }
-    
-        p {
-          padding-bottom: 40px;
-          text-align: center;
-          line-height: 2;
-          color: #a0a4a8;
-          font-size: 16px;
+
+        .hero-header {
+            margin-bottom: clamp(34px, 5vw, 64px);
         }
-    
-        footer {
-          margin: 40px 0;
-          text-align: center;
-          padding: 10px;
-          margin-top: 28vh;
+
+        .hero-header::after {
+            display: block;
+            width: 48px;
+            height: 1px;
+            margin: clamp(28px, 4vw, 48px) auto 0;
+            content: "";
+            background: #8f8e85;
+            transform-origin: center;
+            animation:
+                wordmark-rule 640ms cubic-bezier(0.16, 1, 0.3, 1) 540ms both,
+                wordmark-rule-pulse 6.4s cubic-bezier(0.37, 0, 0.2, 1) 1.45s infinite;
         }
-    
-        footer a {
-          text-decoration: underline;
-          color: inherit;
+
+        .brand {
+            margin: 0;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: clamp(50px, 16vw, 168px);
+            font-weight: 700;
+            line-height: 1.04;
+            letter-spacing: -0.075em;
+        }
+
+        .brand a {
+            display: inline-flex;
+            align-items: baseline;
+            padding-inline-end: 0.075em;
+            color: var(--text);
+            text-decoration: none;
+            transition: color 220ms ease, transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .brand-mask {
+            display: block;
+            overflow: hidden;
+            padding: 0.08em 0.08em 0.13em;
+            margin: -0.08em -0.08em -0.13em;
+            animation: wordmark-pulse 6.4s cubic-bezier(0.37, 0, 0.2, 1) 1.3s infinite;
+        }
+
+        .brand-mask + .brand-mask {
+            animation-delay: 1.46s;
+        }
+
+        .brand-part {
+            display: block;
+            animation: wordmark-enter 920ms cubic-bezier(0.16, 1, 0.3, 1) 100ms both;
+        }
+
+        .brand-mask + .brand-mask .brand-part {
+            animation-delay: 240ms;
+        }
+
+        @keyframes wordmark-enter {
+            0% {
+                opacity: 0;
+                transform: translate3d(0, 105%, 0);
+            }
+
+            24% {
+                opacity: 1;
+            }
+
+            100% {
+                opacity: 1;
+                transform: translate3d(0, 0, 0);
+            }
+        }
+
+        @keyframes wordmark-rule {
+            from {
+                opacity: 0;
+                transform: scaleX(0);
+            }
+
+            to {
+                opacity: 1;
+                transform: scaleX(1);
+            }
+        }
+
+        @keyframes wordmark-pulse {
+            0%, 12%, 44%, 100% {
+                transform: translate3d(0, 0, 0);
+            }
+
+            26% {
+                transform: translate3d(0, -0.052em, 0);
+            }
+        }
+
+        @keyframes wordmark-rule-pulse {
+            0%, 12%, 44%, 100% {
+                transform: scaleX(1);
+            }
+
+            26% {
+                transform: scaleX(1.45);
+            }
+        }
+
+        .brand a:focus-visible {
+            color: #fff;
+        }
+
+        @media (hover: hover) {
+            .brand a:hover {
+                color: #fff;
+                transform: translateY(-3px);
+            }
+        }
+
+        .tagline {
+            max-width: 20em;
+            margin: 0 auto;
+            color: var(--text);
+            font-size: clamp(24px, 3.2vw, 42px);
+            font-weight: 500;
+            line-height: 1.55;
+            letter-spacing: 0.015em;
+            text-wrap: balance;
+        }
+
+        .description {
+            max-width: 42em;
+            margin: 20px auto 0;
+            color: var(--muted);
+            font-size: clamp(15px, 1.6vw, 18px);
+            font-weight: 400;
+            line-height: 1.9;
+            text-wrap: balance;
+        }
+
+        .site-footer {
+            padding: 16px 24px clamp(28px, 4vw, 48px);
+            color: #999a94;
+            font-size: 12px;
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        .site-footer small {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px 12px;
+            font-size: inherit;
+            line-height: 1;
+        }
+
+        .site-footer a {
+            color: inherit;
+            text-decoration-color: #62635e;
+            transition: color 160ms ease, text-decoration-color 160ms ease;
+        }
+
+        .site-footer a:hover {
+            color: var(--text);
+            text-decoration-color: currentColor;
+        }
+
+        @media (min-width: 480px) {
+            .site-footer a {
+                padding-inline-start: 12px;
+                border-inline-start: 1px solid #555651;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            #snowfall {
+                display: none;
+            }
+
+            .brand a,
+            .brand-mask,
+            .brand-part,
+            .hero-header::after,
+            .site-footer a {
+                animation: none;
+                transition: none;
+            }
+
+            .brand a:hover {
+                transform: none;
+            }
+        }
+
+        @media (forced-colors: active) {
+            .brand a {
+                color: LinkText;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1><a href="https://www.xintheme.com/">XinTheme</a></h1>
-        </header>
-        <h3>以设计和技术创造极致用户体验</h3>
-        <p>10余年WordPress网站开发经验，国内知名WordPress主题开发团队！</p>
-        <footer>
-            版权所有 © XinTheme <a href="http://beian.miit.gov.cn">豫ICP备2022016825号-2</a>
-        </footer>
-    </div>
+    <canvas id="snowfall" aria-hidden="true"></canvas>
+    <main>
+        <section class="hero" aria-labelledby="brand-name">
+            <header class="hero-header">
+                <h1 class="brand" id="brand-name">
+                    <a href="https://www.xintheme.com/" aria-label="XinTheme 官网"><span class="brand-mask"><span class="brand-part">Xin</span></span><span class="brand-mask"><span class="brand-part">Theme</span></span></a>
+                </h1>
+            </header>
+            <h2 class="tagline">以设计和技术创造极致用户体验</h2>
+            <p class="description">10余年WordPress网站开发经验，国内知名WordPress主题开发团队！</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <small>
+            <span>版权所有 © XinTheme</span>
+            <a href="https://beian.miit.gov.cn/">豫ICP备2022016825号-2</a>
+        </small>
+    </footer>
+
+    <script>
+        (() => {
+            const canvas = document.getElementById('snowfall');
+            const context = canvas.getContext('2d');
+            const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+            if (!context) {
+                return;
+            }
+
+            let width = 0;
+            let height = 0;
+            let flakes = [];
+            let frameId = null;
+            let previousTime = 0;
+            let elapsed = 0;
+
+            function createDotSprite(soft) {
+                const sprite = document.createElement('canvas');
+                sprite.width = 48;
+                sprite.height = 48;
+                const brush = sprite.getContext('2d');
+                const gradient = brush.createRadialGradient(24, 24, 0, 24, 24, 24);
+
+                gradient.addColorStop(0, 'rgba(255,255,255,1)');
+                gradient.addColorStop(soft ? 0.18 : 0.5, 'rgba(249,250,255,0.85)');
+                gradient.addColorStop(0.78, 'rgba(249,250,255,0.15)');
+                gradient.addColorStop(1, 'rgba(249,250,255,0)');
+
+                brush.fillStyle = gradient;
+                brush.fillRect(0, 0, 48, 48);
+                return sprite;
+            }
+
+            function createCrystalSprite() {
+                const sprite = document.createElement('canvas');
+                sprite.width = 64;
+                sprite.height = 64;
+                const brush = sprite.getContext('2d');
+
+                brush.translate(32, 32);
+                brush.lineCap = 'round';
+                brush.lineJoin = 'round';
+                brush.lineWidth = 2;
+                brush.strokeStyle = '#f4f7ff';
+                brush.shadowColor = 'rgba(244,247,255,0.35)';
+                brush.shadowBlur = 3;
+
+                for (let arm = 0; arm < 6; arm += 1) {
+                    brush.beginPath();
+                    brush.moveTo(0, 0);
+                    brush.lineTo(0, -24);
+                    brush.moveTo(-7, -18);
+                    brush.lineTo(0, -12);
+                    brush.lineTo(7, -18);
+                    brush.moveTo(-4, -24);
+                    brush.lineTo(0, -20);
+                    brush.lineTo(4, -24);
+                    brush.stroke();
+                    brush.rotate(Math.PI / 3);
+                }
+
+                return sprite;
+            }
+
+            const dotSprite = createDotSprite(false);
+            const softSprite = createDotSprite(true);
+            const crystalSprite = createCrystalSprite();
+
+            function createFlake(startAtTop = false) {
+                const depth = Math.pow(Math.random(), 1.7);
+                const crystal = depth > 0.55 && Math.random() < 0.3;
+                const size = crystal ? 7 + depth * 5 : 1.5 + depth * 7;
+
+                return {
+                    x: Math.random() * width,
+                    y: startAtTop ? -size - Math.random() * 36 : Math.random() * height,
+                    size,
+                    opacity: 0.22 + Math.random() * 0.28 + depth * 0.22,
+                    speed: 17 + depth * 43 + Math.random() * 10,
+                    drift: (Math.random() - 0.5) * 15,
+                    sway: 5 + depth * 13,
+                    frequency: 0.4 + Math.random() * 0.9,
+                    phase: Math.random() * Math.PI * 2,
+                    angle: Math.random() * Math.PI * 2,
+                    spin: (Math.random() - 0.5) * 0.6,
+                    crystal,
+                    sprite: crystal ? crystalSprite : (depth > 0.65 ? softSprite : dotSprite)
+                };
+            }
+
+            function resizeSnow() {
+                width = canvas.clientWidth;
+                height = canvas.clientHeight;
+
+                const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+                canvas.width = Math.round(width * pixelRatio);
+                canvas.height = Math.round(height * pixelRatio);
+                context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+
+                const count = Math.min(170, Math.max(28, Math.round(width * height / 9000)));
+                flakes = Array.from({ length: count }, () => createFlake());
+            }
+
+            function drawSnow(timestamp) {
+                const delta = previousTime ? Math.min((timestamp - previousTime) / 1000, 0.05) : 0;
+                previousTime = timestamp;
+                elapsed += delta;
+
+                const wind = Math.sin(elapsed * 0.32) * 10 + Math.sin(elapsed * 0.13) * 6;
+                context.clearRect(0, 0, width, height);
+
+                for (let i = 0; i < flakes.length; i += 1) {
+                    let flake = flakes[i];
+                    const turbulence = Math.sin(elapsed * flake.frequency + flake.phase) * flake.sway;
+
+                    flake.x += (flake.drift + turbulence + wind) * delta;
+                    flake.y += flake.speed * delta;
+                    flake.angle += flake.spin * delta;
+
+                    if (flake.y > height + flake.size) {
+                        flake = createFlake(true);
+                        flakes[i] = flake;
+                    }
+
+                    if (flake.x > width + flake.size) {
+                        flake.x = -flake.size;
+                    } else if (flake.x < -flake.size) {
+                        flake.x = width + flake.size;
+                    }
+
+                    context.globalAlpha = flake.opacity;
+
+                    if (flake.crystal) {
+                        context.save();
+                        context.translate(flake.x, flake.y);
+                        context.rotate(flake.angle);
+                        context.drawImage(flake.sprite, -flake.size / 2, -flake.size / 2, flake.size, flake.size);
+                        context.restore();
+                    } else {
+                        context.drawImage(flake.sprite, flake.x - flake.size / 2, flake.y - flake.size / 2, flake.size, flake.size);
+                    }
+                }
+
+                context.globalAlpha = 1;
+                frameId = window.requestAnimationFrame(drawSnow);
+            }
+
+            function syncSnow() {
+                if (motionPreference.matches || document.hidden) {
+                    if (frameId !== null) {
+                        window.cancelAnimationFrame(frameId);
+                        frameId = null;
+                    }
+
+                    previousTime = 0;
+                    context.clearRect(0, 0, width, height);
+                    return;
+                }
+
+                if (frameId === null) {
+                    resizeSnow();
+                    frameId = window.requestAnimationFrame(drawSnow);
+                }
+            }
+
+            window.addEventListener('resize', () => {
+                if (frameId !== null) {
+                    resizeSnow();
+                }
+            }, { passive: true });
+
+            document.addEventListener('visibilitychange', syncSnow);
+            motionPreference.addEventListener('change', syncSnow);
+            syncSnow();
+        })();
+    </script>
 </body>
 </html>
